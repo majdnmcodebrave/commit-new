@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<link rel="stylesheet" href="style.css">
+<head>
+    <meta charset="UTF-8">
+    <title>Korea</title>
+    <header style="font-size: xxx-large;">Welcome to Korea</header>
+</head>
+
+<body>
+    <div id="preloader">
+        </div>
+
+    <div>
+        <nav class="navbar">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="culture.html">Culture</a></li>
+                <li><a href="food.html">Food</a></li>
+                <li><a href="travel.html">Travel</a></li>
+            </ul>
+        </nav>
+    </div>
+
+    <div id="about">
+        <h2>About Korea</h2>
+        <p>Korea is a peninsula in East Asia divided into two countries: North Korea and South Korea. The capital of South Korea is Seoul, a huge modern city filled with lights, technology, and history. The Korean Peninsula is surrounded by the Yellow Sea and the Sea of Japan.</p>
+        <p>The country has four seasons: cold snowy winters, bright green springs, warm summers, and colorful autumns. It’s known for its beautiful nature like Jeju Island, mountains like Hallasan, and peaceful temples that show Korea’s spiritual side.</p>
+        <p>South Korea is also a global center for technology and culture. Companies like Samsung and Hyundai started there, and K-pop bands like BTS and BLACKPINK made the country famous worldwide. It’s a place where old traditions meet modern life.</p>
+        <p>People in Korea are known for their hospitality, respect for elders, and love for education. Korean schools are very strict, and students study hard to get into good universities.</p>
+    </div>
+     <iframe width="500" height="280" src="https://www.youtube.com/embed/wlNQjzpmMMY?si=IzwUzkoNYr-UrJ9J&amp;controls=0" title="YouTube video player" frameborder="0" allowfullscreen></iframe>
+    <button onclick="myAlert()" class="alert" id="alert">Click me</button>
+    <script>
+        window.addEventListener("load", function() {
+          const loader = document.getElementById("preloader");
+          loader.style.display = "none";
+
+        document.getElementById("alert").addEventListener("click", function() {
+    alert("Hello! this is a styled button");
+}
+)
+})
+    </script>
+
+</body>
+</html>
